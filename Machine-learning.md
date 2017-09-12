@@ -1,3 +1,5 @@
+<a href="https://github.com/Slaymd/MineTrain/wiki"><img width="100px" src="https://i.goopics.net/Y8XqZ.png" alt="Logo"/></a>
+
 We use machine learning in order to improve your players experience. Check here what data is collected.
 
 ## Next stop prediction
