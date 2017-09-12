@@ -1,3 +1,5 @@
+<img src="https://i.goopics.net/Y8XqZ.png" alt="Logo" width="200px"/>
+
 # Creating your own public transit network
 
 ## Imagine it!
