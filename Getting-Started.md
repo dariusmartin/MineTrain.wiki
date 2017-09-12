@@ -52,3 +52,9 @@ and follow the instructions:
 * Minecart call button(s) (a button will be placed, dont place it before)
 
 Repeat that for all stations you need to create. :wink: 
+
+***
+
+Station creation video demo:
+
+[![Station creation demo](https://img.youtube.com/vi/C-loL7AA7Kw/0.jpg)](https://www.youtube.com/watch?v=C-loL7AA7Kw "Station creation demo")
