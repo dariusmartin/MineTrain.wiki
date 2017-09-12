@@ -20,7 +20,9 @@ Yes! That's why MineTrain lightness is great, you can create light rail (tramway
 
 ## :metro: Let's start creating your public transit network!
 
-Go to the Wiki to get more informations: https://github.com/Slaymd/MineTrain/wiki
+Go to the Wiki to get more informations:
+
+<a href="https://github.com/Slaymd/MineTrain/wiki"><img src="https://i.goopics.net/nZrbp.png" alt="Wiki button" width="293px"/></a>
 
 ## :pencil: Discord
 
