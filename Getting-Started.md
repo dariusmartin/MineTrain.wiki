@@ -1,4 +1,4 @@
-<img src="https://i.goopics.net/Y8XqZ.png" alt="Logo" width="200px"/>
+<img width="200px" src="https://i.goopics.net/Y8XqZ.png" alt="Logo"/>
 
 # Creating your own public transit network
 
