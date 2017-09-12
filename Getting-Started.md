@@ -29,10 +29,26 @@ and follow the instructions:
 * Line name: _&9Line 1_ (you can completely personalize colors)
 * (optional) Line acronym: _&9L1_
 
-Repeat that for all lines you need to create.
+Repeat that for all lines you need to create. 😛 
 
 ### Create your stations.
 
 Now your lines are created, you need to make - following our example - _three stations_.
 
-⚠️ Make sure your station have 2 tracks stops, and a spot to set the "minecart call" button. Here an illustration: 
+⚠️ Make sure your stations have 2 tracks stops, and a spot to set the "minecart call" button. Here an illustration: 
+
+<img src="https://i.goopics.net/7Xd3J.png" alt="station schema" width="510px"/>
+
+After, type this command:
+
+`/mtn create station`
+
+and follow the instructions:
+* Station name: _City Hall_
+* Minecart launcher(s) / Terminus:
+    * Station track (where the minecart will be stopped)
+    * Direction track (where the minecart will be launched / if it's a terminus, click on the station track [detector rail])
+    * Line: _Line 1_
+* Minecart call button(s) (a button will be placed, dont place it before)
+
+Repeat that for all stations you need to create. :wink: 
