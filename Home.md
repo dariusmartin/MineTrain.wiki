@@ -22,7 +22,7 @@ Yes! That's why MineTrain lightness is great, you can create light rail (tramway
 
 Go to the Wiki to get more informations:
 
-<a href="https://github.com/Slaymd/MineTrain/wiki"><img src="https://i.goopics.net/nZrbp.png" alt="Wiki button" width="293px"/></a>
+<a href="https://github.com/Slaymd/MineTrain/wiki/Getting-Started"><img src="https://i.goopics.net/nZrbp.png" alt="Wiki button" width="293px"/></a>
 
 ## :pencil: Discord
 
