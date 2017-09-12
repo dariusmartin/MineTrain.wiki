@@ -10,6 +10,6 @@ Suppose your goal is to create 2 light-rail lines with 3 stations following this
 
 Now your network is drawed, you need to build it: Stations, tunnels, tracks...
 
-If you need inspiration I created for you some [station examples here](http://lol.fr).
+If you need inspiration I created for you some [station examples here](https://github.com/Slaymd/MineTrain/wiki/Design#station-designs).
 
 
